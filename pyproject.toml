@@ -1,0 +1,10 @@
+[project]
+name = "microcontroller-connection"
+version = "1.0.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyserial>=3.5",
+    "pyvjoy>=1.0.1",
+]
